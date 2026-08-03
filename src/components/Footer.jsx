@@ -15,24 +15,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-3 mb-6 group">
-              <svg viewBox="0 0 48 48" className="w-10 h-10 lg:w-12 lg:h-12" fill="none">
-                <rect x="4" y="16" width="16" height="28" rx="1" fill="#8B1A2E" opacity="0.9"/>
-                <rect x="12" y="8" width="16" height="36" rx="1" fill="#6E1424" opacity="0.95"/>
-                <rect x="20" y="12" width="16" height="32" rx="1" fill="#8B1A2E"/>
-                <rect x="16" y="4" width="8" height="8" rx="1" fill="#A83050" opacity="0.7"/>
-                <rect x="8" y="20" width="4" height="4" rx="0.5" fill="white" opacity="0.6"/>
-                <rect x="8" y="28" width="4" height="4" rx="0.5" fill="white" opacity="0.6"/>
-                <rect x="16" y="12" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                <rect x="16" y="20" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                <rect x="16" y="28" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                <rect x="24" y="16" width="4" height="4" rx="0.5" fill="white" opacity="0.4"/>
-                <rect x="24" y="24" width="4" height="4" rx="0.5" fill="white" opacity="0.4"/>
-              </svg>
-              <div className="flex flex-col leading-tight">
-                <span className="text-base font-bold tracking-tight">LC FassadenBau</span>
-                <span className="text-xs font-medium tracking-widest text-slate-400">OG</span>
-              </div>
+            <Link to="/" className="block w-fit mb-6 group" aria-label="LC FassadenBau OG – Startseite">
+              <img
+                src="/logo.png"
+                alt="LC FassadenBau OG"
+                className="h-12 lg:h-14 w-auto transition-transform duration-300 group-hover:scale-[1.03]"
+              />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
               Ihr Partner für Vollwärmeschutzfassaden in der Steiermark. Qualität, Erfahrung und Handwerkssinn seit 2022.

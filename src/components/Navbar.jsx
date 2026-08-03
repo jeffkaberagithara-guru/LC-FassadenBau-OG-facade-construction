@@ -58,26 +58,12 @@ export default function Navbar() {
         <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between lg:h-20">
             {/* Logo */}
-            <Link to="/" className="flex items-center gap-3 group">
-              <div className="relative flex items-center justify-center w-10 h-10 lg:w-12 lg:h-12">
-                <svg viewBox="0 0 48 48" className="w-full h-full" fill="none">
-                  <rect x="4" y="16" width="16" height="28" rx="1" fill="#8B1A2E" opacity="0.9"/>
-                  <rect x="12" y="8" width="16" height="36" rx="1" fill="#6E1424" opacity="0.95"/>
-                  <rect x="20" y="12" width="16" height="32" rx="1" fill="#8B1A2E"/>
-                  <rect x="16" y="4" width="8" height="8" rx="1" fill="#A83050" opacity="0.7"/>
-                  <rect x="8" y="20" width="4" height="4" rx="0.5" fill="white" opacity="0.6"/>
-                  <rect x="8" y="28" width="4" height="4" rx="0.5" fill="white" opacity="0.6"/>
-                  <rect x="16" y="12" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                  <rect x="16" y="20" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                  <rect x="16" y="28" width="4" height="4" rx="0.5" fill="white" opacity="0.5"/>
-                  <rect x="24" y="16" width="4" height="4" rx="0.5" fill="white" opacity="0.4"/>
-                  <rect x="24" y="24" width="4" height="4" rx="0.5" fill="white" opacity="0.4"/>
-                </svg>
-              </div>
-              <div className={cn('flex flex-col leading-tight transition-colors duration-300', getTextColor())}>
-                <span className="text-sm font-bold tracking-tight lg:text-base">LC FassadenBau</span>
-                <span className="text-[10px] font-medium tracking-widest uppercase opacity-70 lg:text-xs">OG</span>
-              </div>
+            <Link to="/" className="flex items-center group" aria-label="LC FassadenBau OG – Startseite">
+              <img
+                src="/logo.png"
+                alt="LC FassadenBau OG"
+                className="h-9 w-auto sm:h-10 lg:h-12 transition-transform duration-300 group-hover:scale-[1.03]"
+              />
             </Link>
 
             {/* Desktop Nav */}
