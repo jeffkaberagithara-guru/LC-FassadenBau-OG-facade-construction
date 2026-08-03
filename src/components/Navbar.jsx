@@ -62,7 +62,7 @@ export default function Navbar() {
               <img
                 src="/logo.png"
                 alt="LC FassadenBau OG"
-                className="h-9 w-auto sm:h-10 lg:h-12 transition-transform duration-300 group-hover:scale-[1.03]"
+                className="h-14 w-auto sm:h-16 lg:h-18 transition-transform duration-300 group-hover:scale-[1.03]"
               />
             </Link>
 

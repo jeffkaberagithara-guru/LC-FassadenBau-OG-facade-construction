@@ -19,7 +19,7 @@ export default function Footer() {
               <img
                 src="/logo.png"
                 alt="LC FassadenBau OG"
-                className="h-12 lg:h-14 w-auto transition-transform duration-300 group-hover:scale-[1.03]"
+                className="h-16 lg:h-20 w-auto transition-transform duration-300 group-hover:scale-[1.03]"
               />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
